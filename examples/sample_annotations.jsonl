@@ -1,0 +1,5 @@
+{"id": "001", "text": "The update fixed the crash and the app feels faster.", "label": "positive", "annotator": "victor"}
+{"id": "002", "text": "The export button still does nothing on my device.", "label": "negative", "annotator": "victor"}
+{"id": "003", "text": "The meeting moved to Tuesday afternoon.", "label": "neutral", "annotator": "victor"}
+{"id": "004", "text": "It works, I guess, when it wants to.", "label": "unclear", "annotator": "victor"}
+{"id": "005", "text": "Clear instructions and a quick resolution, thank you.", "label": "positive", "annotator": "victor"}
