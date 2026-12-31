@@ -40,4 +40,4 @@ Requires Python 3.10+. No third-party packages, no API keys — the prompt-testi
 
 ---
 
-*Part of Victor's AI evaluation portfolio. Platform experience: Turing · iMerit · TELUS Digital · Appen · Mercor. Connect on [LinkedIn](https://www.linkedin.com/in/victor-chukwuma-143141449/) · [GitHub profile](https://github.com/Chim-nonso).*
+*Part of Victor's AI evaluation portfolio. Platform experience: · iMerit · TELUS Digital · Appen ·. Connect on [LinkedIn](https://www.linkedin.com/in/victor-chukwuma-143141449/) · [GitHub profile](https://github.com/Chim-nonso).*
